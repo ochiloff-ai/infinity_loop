@@ -6,5 +6,3 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('main_app.urls')),
 ]
-
-# Lokal serverda static va media fayllarni ishlashga majburlash
