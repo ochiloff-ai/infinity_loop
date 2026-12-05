@@ -14,11 +14,11 @@ SERVICES = [
 ]
 
 TESTIMONIALS = [
-    {'name': 'Aziz Karimov', 'role': 'Shop owner', 'photo': 'img/testimonial-img-01.jpg',
+    {'name': 'Aziz Karimov', 'role': 'Shop owner', 'photo': 'img/testimonial-img-02.jpg',
      'text': 'Our online store was ready in two weeks and the admin panel is very easy to use.'},
-    {'name': 'Malika Rahimova', 'role': 'Marketing manager', 'photo': 'img/testimonial-img-02.jpg',
+    {'name': 'Malika Rahimova', 'role': 'Marketing manager', 'photo': 'img/testimonial-img-01.jpg',
      'text': 'The sales report helped us understand which products really sell.'},
-    {'name': 'John Smith', 'role': 'Startup founder', 'photo': 'img/testimonial-img-03.jpg',
+    {'name': 'Emily Clark', 'role': 'Startup founder', 'photo': 'img/testimonial-img-03.jpg',
      'text': 'Clear communication and clean code. We will work together again.'},
     {'name': 'Dilnoza Usmonova', 'role': 'Designer', 'photo': 'img/testimonial-img-04.jpg',
      'text': 'They turned my design into a working website exactly as I imagined.'},
